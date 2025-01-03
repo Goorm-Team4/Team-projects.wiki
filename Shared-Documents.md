@@ -1,3 +1,34 @@
+# Code Convention
+- 문자열을 처리할 때는 쌍따옴표를 사용하도록 합니다. 
+- 문장이 종료될 때는 세미콜론을 붙여줍니다. 
+- 함수명, 변수명은 카멜케이스로 작성합니다. 
+- 가독성을 위해 한 줄에 하나의 문장만 작성합니다. 
+- 주석은 설명하려는 구문에 맞춰 들여쓰기 합니다.
+```javascript
+// Good
+function someFunction() {
+  ...
+
+  // statement에 관한 주석
+  statements
+}
+```
+- 연산자 사이에는 공백을 추가하여 가독성을 높입니다. 
+```
+a+b+c+d // bad
+a + b + c + d // good
+```
+- 콤마 다음에 값이 올 경우 공백을 추가하여 가독성을 높입니다.
+```
+var arr = [1,2,3,4]; //bad
+var arr = [1, 2, 3, 4]; //good
+```
+- 생성자 함수명의 맨 앞글자는 대문자로 합니다. 
+```
+function Person(){}
+```
+
+
 # Git Commuit Message Convention
 
 🖤 커밋 메시지 컨벤션
