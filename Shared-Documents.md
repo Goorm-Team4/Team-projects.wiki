@@ -1,1 +1,9 @@
-test
+1. [카테고리 DB안쓰고 enum으로 관리하는 이유](https://velog.io/@eatnuh/%EA%B3%84%EC%B8%B5%ED%98%95-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-Enum%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC)
+2. [PR review 약어 의미](https://yoon-jj.tistory.com/10)
+3. [PR 브랜치 보호](https://usage.tistory.com/165)
+4. [FE 성능측정 기준](https://sungrinhan.github.io/posts/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%EC%84%B1%EB%8A%A5%EC%B8%A1%EC%A0%95/)
+5. [ConcurrentHashMap](https://peonyf.tistory.com/entry/JAVA-HashMap%EC%99%80-Enum)
+6. [DI 설명](https://velog.io/@think2wice/Spring-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85DI%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
+7. [스프링 프로젝트명 역순인 이유](https://velog.io/@topqr123q/spring-boot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8C%A8%EC%BA%90%EC%A7%80%EB%AA%85-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9E%91%EC%84%B1%ED%95%B4%EC%9A%94)
+8. [Git branch 전략](https://devocean.sk.com/blog/techBoardDetail.do?ID=165571&boardType=techBlog)
+9. [검색엔진 설명](https://right1203.tistory.com/39)
