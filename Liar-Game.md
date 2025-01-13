@@ -29,7 +29,7 @@ AI를 활용한 라이어 게임
 ### [대기실 페이지]
 | 방장 | 유저 |
 |-----------|-----------|
-|<img src="https://github.com/user-attachments/assets/8832f3a9-47d3-4de9-a55c-a71f866229c3" alt="Waiting Manager Page" width="400"> | <img src="https://github.com/user-attachments/assets/8832f3a9-47d3-4de9-a55c-a71f866229c3" alt="Waiting User Page" width="400">|
+|<img src="https://github.com/user-attachments/assets/8832f3a9-47d3-4de9-a55c-a71f866229c3" alt="Waiting Manager Page" width="400"> | <img src="https://github.com/user-attachments/assets/ad8176a2-551d-42df-b2d0-e472f449be2d" alt="Waiting User Page" width="400">|
 
 - **링크 복사 (버튼)**  
   - 대기실 페이지 URL 복사
@@ -52,7 +52,7 @@ AI를 활용한 라이어 게임
 ### [역할 분배 알림 페이지]
 | 라이어 | 시민 |
 |-----------|-----------|
-|<img src="https://github.com/user-attachments/assets/c6279644-3432-4f0d-886b-4e8f1117774e" alt="Role Page" width="400"> | <img src="https://github.com/user-attachments/assets/c6279644-3432-4f0d-886b-4e8f1117774e" alt="Role Page" width="400">|
+|<img src="https://github.com/user-attachments/assets/b0c0b426-21b6-45ad-98b7-f0c5152ed603" alt="Liar Role Page" width="400"> | <img src="https://github.com/user-attachments/assets/c6279644-3432-4f0d-886b-4e8f1117774e" alt="Citizen Role Page" width="400">|
 
 - **역할 출력**
   
@@ -65,7 +65,7 @@ AI를 활용한 라이어 게임
 ### [턴 페이지]
 | 본인 턴일 경우 | 본인 턴이 아닐 경우 |
 |-----------|-----------|
-|<img src="https://github.com/user-attachments/assets/7b0299dd-48e1-46d4-860b-0c32633f49c0" alt="Turn Page" width="400"> | <img src="https://github.com/user-attachments/assets/7b0299dd-48e1-46d4-860b-0c32633f49c0" alt="Turn Page" width="400"> |
+|<img src="https://github.com/user-attachments/assets/06f41d3d-18e9-4b8e-841c-f337318b48fe" alt="Turn Page" width="400"> | <img src="https://github.com/user-attachments/assets/7b0299dd-48e1-46d4-860b-0c32633f49c0" alt="Turn Page" width="400"> |
 
 - **입력창 및 전송 버튼**
 
@@ -161,7 +161,7 @@ AI를 활용한 라이어 게임
 ### [결과 페이지]
 | 라이어 승리 | 시민 승리 |
 | -------- | -------- |
-|<img src="https://github.com/user-attachments/assets/8a4025a3-49b4-4a71-b112-d9b58e2a6333" alt="Win Liar Page" width="400"> | <img src="https://github.com/user-attachments/assets/8a4025a3-49b4-4a71-b112-d9b58e2a6333" alt="Win Citizen Page" width="400">|
+|<img src="https://github.com/user-attachments/assets/12de71ad-c7e6-4a81-a966-8f362d53eb5b" alt="Win Liar Page" width="400"> | <img src="https://github.com/user-attachments/assets/d2743921-6e22-4ce7-a202-a209bb7149ec" alt="Win Citizen Page" width="400">|
 
 - **다시 하기 (버튼)**  
   - 새로운 대기실 페이지 생성 및 이동  
