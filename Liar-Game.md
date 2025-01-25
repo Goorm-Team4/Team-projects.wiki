@@ -144,7 +144,7 @@ AI를 활용한 라이어 게임
 ### [최후의 저항 페이지]
 | 최후의 저항 |
 | -------- |
-|<img src="https://github.com/user-attachments/assets/373fe6e7-b98e-4a8a-b485-24dfa633cdc5" alt="Regist Page" width="400">|
+|<img src="https://github.com/user-attachments/assets/373fe6e7-b98e-4a8a-b485-24dfa633cdc5" alt="Resist Page" width="400">|
 
 - **입력창**
   - 입력은 라이어만 가능
